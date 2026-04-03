@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My To-Do List</h1>
+            <p class="subtitle">Stay organized and productive</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="taskInput" 
+                        placeholder="Enter a new task..."
+                        class="task-input"
+                    >
+                </div>
+                <div class="input-group">
+                    <input 
+                        type="date" 
+                        id="dueDateInput" 
+                        class="date-input"
+                    >
+                </div>
+                <button id="addButton" class="add-btn">Add Task</button>
+            </div>
+
+            <div class="tasks-section">
+                <div id="taskList" class="task-list"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 To-Do List App | Built with TypeScript</p>
+        </footer>
+    </div>
+
+    <script type="module" src="dist/todo.js"></script>
+</body>
+</html>
